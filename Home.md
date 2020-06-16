@@ -48,7 +48,7 @@ You can minimize the xpra window now.
 **4. Start remote application**
 
 If you have installed TopIcon plus, you should see a X icon in the top of the desktop.
-
+![](https://github.com/sbyebss/xpra_document/blob/master/banner.png)
 Click it and hit `start`, then hit `Accessories`, then hit `Files`.
 Now you can check the remote file folder from your local machine!
 Also, you can open remote terminal etc.
