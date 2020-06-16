@@ -39,14 +39,7 @@ Open a terminal and ssh to your remote machine. type
 
 **3. Connect to remote via xpra**
 
-Hit connect on the xpra main window. 
-
-Choose "SSH -> SSH" mode.   For proxy, type in your username jfan97  @ ssh.ae.gatech.edu.   For server choose your workstation, ae-scml-406093.ae.gatech.edu.   
-
-Click connect.   
-
-It should pop up windows for your passwords and the two factor authentication for ssh.ae.gatech.edu.   
-
+Hit connect on the xpra main window. Use any method you use to connect to remote machine.
 When you connect successfully, it will say
 "Handshake Complete".   
 
@@ -55,7 +48,7 @@ You can minimize the xpra window now.
 **4. Start remote application**
 
 If you have installed TopIcon plus, you should see a X icon in the top of the desktop.
-![image](uploads/b2e1f19eda4d421275c785393cb0e5ec/image.png)
+
 Click it and hit `start`, then hit `Accessories`, then hit `Files`.
 Now you can check the remote file folder from your local machine!
 Also, you can open remote terminal etc.
